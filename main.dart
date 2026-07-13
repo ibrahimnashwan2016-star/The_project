@@ -68,9 +68,10 @@ void removeStudent() {
   if (id == null) {
     print("Invalid");
     return;
-    students.removeWhere((student) => student['id'] == id);
-    print("Remov Done");
   }
+  
+  students.removeWhere((student) => student['id'] == id);
+  print("Remov Done");
 }
 
 void showStudent() {
